@@ -42,3 +42,10 @@ npm run build
 ```sh
 npm run lint
 ```
+
+##
+
+使用技術與框架
+
+- 前端框架: Vue
+- CSS框架: Bootstrap
