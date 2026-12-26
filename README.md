@@ -1,16 +1,44 @@
-# 里程碑 6 實作專案（單人練習）
+# .
 
-## 協作與版控約定
-- **主分支**：`main`（保持可啟動／可部署狀態，避免直接寫功能）
-- **分支命名**：`feat/xxx`、`fix/xxx`、`chore/xxx`
-- **Commit 格式**：`feat: ...`、`fix: ...`、`docs: ...`、`chore: ...`
-- **合併方式**：以 PR 合併至 `main`（保留變更脈絡）
+This template should help get you started developing with Vue 3 in Vite.
 
-## 專案資訊（後續逐步補齊）
-- 前端框架：待 Day 3 補齊
-- CSS 框架：待 Day 3 補齊
-- API 來源與網址：待 Day 6 補齊
-- 沿用風格（主題類型 × 風格）：待 Day 10 補齊
+## Recommended IDE Setup
 
-## 紀錄
-- Day 1：已建立 Repo 與協作約定初版。
+[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+
+## Recommended Browser Setup
+
+- Chromium-based browsers (Chrome, Edge, Brave, etc.):
+  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
+  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
+- Firefox:
+  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
+  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+
+## Customize configuration
+
+See [Vite Configuration Reference](https://vite.dev/config/).
+
+## Project Setup
+
+```sh
+npm install
+```
+
+### Compile and Hot-Reload for Development
+
+```sh
+npm run dev
+```
+
+### Compile and Minify for Production
+
+```sh
+npm run build
+```
+
+### Lint with [ESLint](https://eslint.org/)
+
+```sh
+npm run lint
+```
