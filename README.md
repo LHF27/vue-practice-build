@@ -43,9 +43,12 @@ npm run build
 npm run lint
 ```
 
-##
-
-使用技術與框架
+## 使用技術與框架
 
 - 前端框架: Vue
 - CSS框架: Bootstrap
+
+## API 來源
+
+- 來源：六角課程電商 API
+- API path：`rookiefan`
