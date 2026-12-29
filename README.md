@@ -50,5 +50,8 @@ npm run lint
 
 ## API 來源
 
-- 來源：六角課程電商 API
+- 來源：六角課程電商 API（LiveJS API）
+- Base URL：`https://livejs-api.hexschool.io`
 - API path：`rookiefan`
+- 商品列表驗證端點：`GET /api/livejs/v1/customer/{api_path}/products`（已於 2026-12-30 外部驗證 `status: true`）
+- 環境變數：本機於 `.env` 設定 `VITE_API_BASE_URL`、`VITE_API_PATH`（`.env.example` 僅保留變數名稱，不存敏感資訊）[cite: 2]
