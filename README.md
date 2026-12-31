@@ -55,3 +55,14 @@ npm run lint
 - API path：`rookiefan`
 - 商品列表驗證端點：`GET /api/livejs/v1/customer/{api_path}/products`（已於 2026-12-30 外部驗證 `status: true`）
 - 環境變數：本機於 `.env` 設定 `VITE_API_BASE_URL`、`VITE_API_PATH`（`.env.example` 僅保留變數名稱，不存敏感資訊）[cite: 2]
+
+## 頁面路由表（6 條前台路由）
+
+| 路由用途             | 路徑             | 檔案元件                | 里程碑 6 要做到            |
+| :------------------- | :--------------- | :---------------------- | :------------------------- |
+| 首頁                 | `/`              | `HomeView.vue`          | 連得到，顯示頁面標題       |
+| 商品列表             | `/products`      | `ProductsView.vue`      | Day 11～12 串 API 列出名稱 |
+| 商品詳情（動態路由） | `/products/:id`  | `ProductDetailView.vue` | Day 8 取出並顯示 `id`      |
+| 購物車               | `/cart`          | `CartView.vue`          | 連得到，顯示頁面標題       |
+| 結帳                 | `/checkout`      | `CheckoutView.vue`      | 連得到，顯示頁面標題       |
+| 購買成功             | `/order-success` | `OrderSuccessView.vue`  | 連得到，顯示頁面標題       |
