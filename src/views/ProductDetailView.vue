@@ -1,15 +1,11 @@
-<template>
-  <div class="about">
-    <h1>This is an about ProductDetail</h1>
-  </div>
-</template>
+<script setup>
+import { useRoute } from 'vue-router'
+const route = useRoute()
+</script>
 
-<style>
-@media (min-width: 1024px) {
-  .about {
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-  }
-}
-</style>
+<template>
+  <main>
+    <h1>商品詳情</h1>
+    <p>編號：{{ route.params.id }}</p>
+  </main>
+</template>
