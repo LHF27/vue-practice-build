@@ -1,0 +1,10 @@
+// 自訂主色與輔色（用來覆蓋 Bootstrap 預設值）
+$primary: #5c6ac4;
+$secondary: #6c757d;
+
+// 自訂預設字體（可依需求調整）
+$font-family-sans-serif:
+  'Noto Sans TC',
+  system-ui,
+  -apple-system,
+  sans-serif;

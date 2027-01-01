@@ -6,5 +6,6 @@ import FrontFooter from '@/components/FrontFooter.vue'
 <template>
   <FrontHeader />
   <RouterView />
+  <h1 class="text-danger">My App</h1>
   <FrontFooter />
 </template>

@@ -1,4 +1,4 @@
-# .
+# vue-practice-build
 
 This template should help get you started developing with Vue 3 in Vite.
 
@@ -45,16 +45,23 @@ npm run lint
 
 ## 使用技術與框架
 
-- 前端框架: Vue
-- CSS框架: Bootstrap
+- 前端框架：Vue 3
+- 建置工具：Vite
+- 路由管理：Vue Router
+- CSS 框架：Bootstrap 5.3+
 
 ## API 來源
 
 - 來源：六角課程電商 API（LiveJS API）
 - Base URL：`https://livejs-api.hexschool.io`
-- API path：`rookiefan`
 - 商品列表驗證端點：`GET /api/livejs/v1/customer/{api_path}/products`（已於 2026-12-30 外部驗證 `status: true`）
-- 環境變數：本機於 `.env` 設定 `VITE_API_BASE_URL`、`VITE_API_PATH`（`.env.example` 僅保留變數名稱，不存敏感資訊）[cite: 2]
+
+## 環境變數設定
+
+1. 複製專案根目錄的 `.env.example` 並重新命名為 `.env`
+2. 填入以下變數（本機開發用，`.env` 已加入 `.gitignore` 不會推上 Git）：
+   - `VITE_API_BASE_URL`：API 基礎網址
+   - `VITE_API_PATH`：個人或團隊共用的 API path（請向專案負責人索取或自行註冊）
 
 ## 頁面路由表（6 條前台路由）
 
